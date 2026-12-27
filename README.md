@@ -8,6 +8,10 @@ Starting a new Discord bot usually means repeating the same boilerplate: wiring 
 I built this template to give myself a consistent, ready-to-run baseline where:
 - Secrets stay out of source control via a gitignored `.env` file.
 - Database schemas are handled automatically via EF Core Migrations on startup.
+- Database integration is prepared in advance to skip tedious startup.
+- Slash commands and basic utility is setup and ready for expansion.
+- The bot source code is build upon a service based architecture, like i am already familiar with.
+- The bot is ready to deploy onto the docker engine.
 
 ## What's Included / What You Can Do With It
 - **Slash Commands & Interactions**: Pre-wired with `Discord.Net`'s `InteractionService` and a one-time registration guard in the `Ready` event so your bot won't spam Discord's API on reconnects.
