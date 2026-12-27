@@ -1,0 +1,4 @@
+discordbot.env
+discordbot.db-wal
+discordbot.db
+discordbot.db-shm
